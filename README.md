@@ -1,6 +1,9 @@
 # README
 <img width="128" height="128" alt="스크린샷 2026-12-02 163321" src="https://github.com/user-attachments/assets/23cb4202-7dae-4d0c-b80b-a7eefcb7a802" />
+
 2D casual pixel adventure
+
+## LICENSE
 
 My contribution : main planning, main art, sub develop
 
